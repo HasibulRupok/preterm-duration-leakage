@@ -1,0 +1,33 @@
+# Manuscript and planning files: never publish
+/Paper/
+/Draft_Paper.md
+/Research Plan.md
+*.tex.bak
+*.docx
+
+# Raw and processed CDC data: download from the source instead
+*.zip
+*.parquet
+Nat20*us*
+flow_*.json
+QPAIN2027_cohort_cache/
+
+# Quick-test output (not valid results)
+*_QUICKTEST/
+
+# Python and Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+.env
+
+# Editors and operating systems
+.vscode/
+.idea/
+.claude/
+.DS_Store
+Thumbs.db
+desktop.ini

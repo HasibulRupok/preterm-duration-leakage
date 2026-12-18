@@ -1,0 +1,22 @@
+\begin{table}[t]
+\caption{Simulation: conformal coverage}
+\label{tab:S2_simulation_conformal}
+\centering
+\begin{tabular}{lcccccccc}
+\hline
+Setting & Model & Input & AUROC & cov\_term & cov\_preterm & flagged\_preterm & cleared\_term & deferred \\ \hline
+Length only & Safe & As recorded & 0.562 & 0.898 & 0.897 & 0.111 & 0.120 & 0.769 \\
+Length only & Counters & As recorded & 0.754 & 0.899 & 0.899 & 0.124 & 0.365 & 0.511 \\
+Length only & Counters & Frozen wk 24, linear & 0.551 & 0.054 & 1.000 & 0.946 & 0.000 & 0.054 \\
+Length only & Counters & Frozen wk 24, acog & 0.489 & 0.027 & 1.000 & 0.971 & 0.000 & 0.029 \\
+Preterm attend less & Safe & As recorded & 0.562 & 0.898 & 0.897 & 0.111 & 0.120 & 0.769 \\
+Preterm attend less & Counters & As recorded & 0.901 & 0.898 & 0.897 & 0.151 & 0.689 & 0.160 \\
+Preterm attend less & Counters & Frozen wk 24, linear & 0.670 & 0.066 & 1.000 & 0.937 & 0.005 & 0.058 \\
+Preterm attend less & Counters & Frozen wk 24, acog & 0.579 & 0.031 & 1.000 & 0.969 & 0.000 & 0.031 \\
+Preterm seen more & Safe & As recorded & 0.562 & 0.898 & 0.897 & 0.111 & 0.120 & 0.769 \\
+Preterm seen more & Counters & As recorded & 0.677 & 0.898 & 0.904 & 0.117 & 0.257 & 0.627 \\
+Preterm seen more & Counters & Frozen wk 24, linear & 0.497 & 0.233 & 1.000 & 0.762 & 0.000 & 0.238 \\
+Preterm seen more & Counters & Frozen wk 24, acog & 0.453 & 0.165 & 1.000 & 0.825 & 0.000 & 0.175 \\
+\hline
+\end{tabular}
+\end{table}

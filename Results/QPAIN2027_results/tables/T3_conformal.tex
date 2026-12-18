@@ -1,0 +1,14 @@
+\begin{table}[t]
+\caption{Conformal coverage with recorded and frozen counters}
+\label{tab:T3_conformal}
+\centering
+\begin{tabular}{lcccccccc}
+\hline
+Setting & Model & Input & AUROC & cov\_term & cov\_preterm & flagged\_preterm & cleared\_term & deferred \\ \hline
+LightGBM, wk 24 & Safe & As recorded & 0.668 & 0.900 & 0.900 & 0.117 & 0.219 & 0.664 \\
+LightGBM, wk 24 & Counters & As recorded & 0.773 & 0.900 & 0.897 & 0.127 & 0.379 & 0.494 \\
+LightGBM, wk 24 & Counters & Frozen wk 24, linear & 0.575 & 0.155 & 0.996 & 0.847 & 0.003 & 0.150 \\
+LightGBM, wk 24 & Counters & Frozen wk 24, acog & 0.534 & 0.113 & 0.996 & 0.886 & 0.001 & 0.113 \\
+\hline
+\end{tabular}
+\end{table}

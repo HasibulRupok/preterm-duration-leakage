@@ -1,0 +1,25 @@
+\begin{table}[t]
+\caption{Conformal coverage under three visit schedules}
+\label{tab:T10_conformal_three_schedules}
+\centering
+\begin{tabular}{lcccccccc}
+\hline
+Setting & Model & Input & AUROC & cov\_term & cov\_preterm & flagged\_preterm & cleared\_term & deferred \\ \hline
+LightGBM, wk 24 & Safe & As recorded & 0.668 & 0.900 & 0.900 & 0.117 & 0.219 & 0.664 \\
+LightGBM, wk 24 & Counters & As recorded & 0.773 & 0.900 & 0.897 & 0.127 & 0.379 & 0.494 \\
+LightGBM, wk 24 & Counters & Frozen wk 24, linear & 0.575 & 0.155 & 0.996 & 0.847 & 0.003 & 0.150 \\
+LightGBM, wk 24 & Counters & Frozen wk 24, ACOG & 0.534 & 0.113 & 0.996 & 0.886 & 0.001 & 0.113 \\
+LightGBM, wk 24 & Counters & Frozen wk 24, data-driven & 0.583 & 0.201 & 0.993 & 0.803 & 0.006 & 0.191 \\
+Logistic regression, wk 24 & Safe & As recorded & 0.642 & 0.898 & 0.897 & 0.116 & 0.188 & 0.696 \\
+Logistic regression, wk 24 & Counters & As recorded & 0.738 & 0.899 & 0.900 & 0.125 & 0.277 & 0.598 \\
+Logistic regression, wk 24 & Counters & Frozen wk 24, linear & 0.625 & 0.227 & 0.995 & 0.780 & 0.003 & 0.218 \\
+Logistic regression, wk 24 & Counters & Frozen wk 24, ACOG & 0.551 & 0.131 & 0.995 & 0.867 & 0.001 & 0.132 \\
+Logistic regression, wk 24 & Counters & Frozen wk 24, data-driven & 0.630 & 0.324 & 0.992 & 0.686 & 0.004 & 0.309 \\
+LightGBM, wk 28 & Safe & As recorded & 0.664 & 0.900 & 0.892 & 0.116 & 0.224 & 0.661 \\
+LightGBM, wk 28 & Counters & As recorded & 0.770 & 0.900 & 0.899 & 0.125 & 0.374 & 0.501 \\
+LightGBM, wk 28 & Counters & Frozen wk 28, linear & 0.599 & 0.389 & 0.984 & 0.620 & 0.017 & 0.364 \\
+LightGBM, wk 28 & Counters & Frozen wk 28, ACOG & 0.533 & 0.226 & 0.988 & 0.774 & 0.004 & 0.222 \\
+LightGBM, wk 28 & Counters & Frozen wk 28, data-driven & 0.596 & 0.394 & 0.982 & 0.615 & 0.017 & 0.368 \\
+\hline
+\end{tabular}
+\end{table}

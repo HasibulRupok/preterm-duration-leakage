@@ -1,0 +1,42 @@
+FULL RUN
+
+Cohort: 2023 3,482,852, 2024 3,515,502; used train 600,000, calibration 200,000, test 500,000
+Preterm rate in test: 0.0865
+
+AUROC safe model:     0.668 (0.665-0.670)
+AUROC with counters:  0.773 (0.771-0.775)
+Real gain:            +0.105 (+0.103 to +0.108)
+Placebo, linear       +0.088 (+0.087 to +0.090), DAF 0.84 (0.82-0.85)
+Placebo, ACOG         +0.168 (+0.166 to +0.170), DAF 1.60 (1.57-1.62)
+
+Reading: The two curves disagree. Say so plainly and report both.
+
+Conformal coverage (target 0.90)
+   Model                Input  AUROC  cov_term  cov_preterm  flagged_preterm  cleared_term  deferred
+    Safe          As recorded  0.668     0.900        0.900            0.117         0.219     0.664
+Counters          As recorded  0.773     0.900        0.897            0.127         0.379     0.494
+Counters Frozen wk 24, linear  0.575     0.155        0.996            0.847         0.003     0.150
+Counters   Frozen wk 24, acog  0.534     0.113        0.996            0.886         0.001     0.113
+
+Term coverage, counters model: 0.900 recorded, 0.113-0.155 frozen
+
+Logistic regression and week 28
+                   Setting           Input  Gain    lo    hi   DAF  DAF_lo  DAF_hi
+Logistic regression, wk 24   Real counters 0.096 0.093 0.099   NaN     NaN     NaN
+Logistic regression, wk 24 Placebo, linear 0.093 0.091 0.095 0.965   0.939   0.989
+Logistic regression, wk 24   Placebo, ACOG 0.176 0.173 0.178 1.829   1.787   1.874
+           LightGBM, wk 28   Real counters 0.105 0.102 0.108   NaN     NaN     NaN
+           LightGBM, wk 28 Placebo, linear 0.087 0.084 0.089 0.824   0.806   0.844
+           LightGBM, wk 28   Placebo, ACOG 0.168 0.166 0.171 1.599   1.569   1.629
+
+Subgroups, safe model
+         Group      n  Preterm  AUROC  cov_term  cov_preterm  flagged_preterm  cleared_term  deferred
+      NH White 245587    0.077  0.673     0.913        0.866            0.101         0.281     0.618
+      NH Black  63753    0.120  0.667     0.846        0.938            0.182         0.138     0.680
+       NH AIAN   3308    0.111  0.681     0.834        0.935            0.199         0.137     0.664
+      NH Asian  31327    0.077  0.638     0.936        0.865            0.075         0.249     0.677
+      NH NHOPI   1455    0.109  0.635     0.857        0.912            0.160         0.147     0.693
+NH Multiracial  12557    0.094  0.667     0.889        0.908            0.130         0.192     0.678
+      Hispanic 137329    0.087  0.649     0.897        0.930            0.118         0.146     0.736
+
+Versions: python 3.13.18, lightgbm 4.6.0, scikit-learn 1.6.1, pandas 2.2.3, seed 0
